@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Streaming Platform</h1>
+        <a href="index.html" class="back-link">Volver</a>
+    </header>
+
+    <main class="player-layout">
+
+        <section class="player-main">
+
+            <video id="video-player" controls class="main-video"></video>
+
+            <h2 id="video-title"></h2>
+
+            <p id="video-description"></p>
+
+            <section class="comments-section">
+                <h2>Comentarios</h2>
+
+                <form id="comment-form" class="comment-form">
+                    <input type="text" id="comment-input" placeholder="Escribe un comentario">
+                    <button type="submit">Comentar</button>
+                </form>
+
+                <div id="comments-container"></div>
+            </section>
+
+        </section>
+
+        <aside class="recommendations">
+            <h2>Recomendados</h2>
+            <div id="recommendations-container"></div>
+        </aside>
+
+    </main>
+
+    <script src="player.js"></script>
+
+</body>
+
+</html>

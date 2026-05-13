@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="brand">
+        <div class="logo-box">▶</div>
+        <h1>Mi Perfil</h1>
+    </div>
+
+    <nav>
+        <a href="index.html" class="back-link">Inicio</a>
+        <button id="logout-button">Cerrar sesión</button>
+    </nav>
+
+</header>
+
+<main>
+
+    <section class="upload-section">
+        <h2>Información del usuario</h2>
+        <div id="profile-container"></div>
+    </section>
+
+    <section class="upload-section" id="upload-section">
+
+        <h2>Subir nuevo video</h2>
+
+        <form id="upload-form" class="upload-form">
+
+            <input 
+                type="text" 
+                id="title" 
+                placeholder="Título del video" 
+                required
+            >
+
+            <textarea 
+                id="description" 
+                placeholder="Descripción" 
+                required
+            ></textarea>
+
+            <input 
+                type="text" 
+                id="upload-category" 
+                placeholder="Escribe la categoría del video" 
+                required
+            >
+
+            <input 
+                type="file" 
+                id="video-file" 
+                accept="video/*" 
+                required
+            >
+
+            <input 
+                type="file" 
+                id="thumbnail-file" 
+                accept="image/*" 
+                required
+            >
+
+            <button type="submit">
+                Subir video
+            </button>
+
+        </form>
+
+    </section>
+
+    <section class="upload-section">
+        <h2>Videos subidos por el usuario</h2>
+        <section class="videos-grid" id="user-videos-container"></section>
+    </section>
+
+</main>
+
+<script src="profile.js"></script>
+
+</body>
+</html>
